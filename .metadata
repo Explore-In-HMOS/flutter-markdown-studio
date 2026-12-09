@@ -1,0 +1,18 @@
+version:
+  revision: "62357a93d653bf844f730bb1f4b7cc9e2139d14e"
+  channel: "[user-branch]"
+
+project_type: app
+
+migration:
+  platforms:
+    - platform: root
+      create_revision: 62357a93d653bf844f730bb1f4b7cc9e2139d14e
+      base_revision: 62357a93d653bf844f730bb1f4b7cc9e2139d14e
+    - platform: ohos
+      create_revision: 62357a93d653bf844f730bb1f4b7cc9e2139d14e
+      base_revision: 62357a93d653bf844f730bb1f4b7cc9e2139d14e
+
+  unmanaged_files:
+    - 'lib/main.dart'
+    - 'ios/Runner.xcodeproj/project.pbxproj'

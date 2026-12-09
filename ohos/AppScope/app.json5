@@ -1,0 +1,11 @@
+{
+  "app": {
+    "bundleName": "com.hmosdemos.pc_2in1.markdown_studio",
+    "vendor": "hmosdemos",
+    "versionCode": 1000000,
+    "versionName": "1.0.0",
+    "icon": "$media:app_icon",
+    "label": "$string:app_name",
+    "configuration": "$profile:configuration"
+  }
+}
